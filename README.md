@@ -50,6 +50,17 @@ The SQLite database will be created automatically when the application runs.
 - Input validation
 - Git and GitHub basics
 
+## Project Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### 2. View Students
+![View Students](screenshots/view-students.png)
+
+### 3. Search Student
+![Search Student](screenshots/search-student.png)
+
 ## Author
 
 Student Management System – Python Beginner Project
